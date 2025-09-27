@@ -35,7 +35,7 @@ pip install -r requirements.txt
 streamlit run supply_chain_dashboard_sqlite.py
 ```
 
-The dashboard will open at: http://localhost:8501
+The dashboard will open at: https://a5zig7yihpav7dkczi9n2m.streamlit.app/
 
 ## Key Components
 
@@ -90,3 +90,4 @@ This system provides:
 - Mobile application
 - Real-time notifications
 - Integration with ERP systems
+
